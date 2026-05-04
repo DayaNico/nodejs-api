@@ -1,0 +1,16 @@
+{
+    "books" :[
+        {
+            "id": 1,
+            "title": "Los 7 hábitos de la gente altamente efectiva",
+            "author": "Stephen R. Covey",
+            "year": 1989
+        },
+        {
+            "id": 2,
+            "title": "Padre rico, padre pobre",
+            "author": "Robert Kiyosaki",
+            "year": 1997
+        }
+    ]
+}
